@@ -5,24 +5,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BistroFlow - All-in-One Restaurant Management Platform</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-
-    <header>
-        <a href="index.html"><img src="images/restaurant-logo.png" alt="Zema Restaurant Managment system Logo"
-                width="100" height="100"></a>
-        <h1>Zema (BistroFlow) - All-in-One Restaurant Management Platform</h1>
-        <p>Complete cloud-based software suite empowering restaurants, cafes, and bars with seamless point of sale,
-            kitchen automation, and business intelligence.</p>
-        <nav>
-            <ul>
-                <li><a href="index.html"> Home</a></li>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="brand">Zema (BistroFlow)</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
                 <li><a href="pages/about.html">About Us</a></li>
+                <li><a href="pages/Manager_Dash.html">Manager Dashboard</a></li>
                 <li><a href="pages/FreeTrial.html">Start 3-Days Free Trial</a></li>
             </ul>
-        </nav>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <a href="index.html"><img src="images/restaurant-logo.png" alt="Zema Restaurant Management System Logo"
+                width="100" height="100"></a>
+        <div>
+            <h1>Zema (BistroFlow) - All-in-One Restaurant Management Platform</h1>
+            <p>Complete cloud-based software suite empowering restaurants, cafes, and bars with seamless point of sale,
+                kitchen automation, and business intelligence.</p>
+        </div>
     </header>
+
+
 
     <main>
         <section>
@@ -39,22 +48,30 @@
         <section>
             <h2>What We Offer: Core Platform Capabilities</h2>
             <p>Our complete software ecosystem covers every crucial operational role in the hospitality lifecycle:</p>
-            <ul>
-                <li><strong>Front-Counter Cashier POS:</strong> Rapid order entry, split checks, tax calculations, and
+            <ul class="card-grid">
+                <li class="sub-card"><strong>Front-Counter Cashier POS:</strong> Rapid order entry, split checks, tax
+                    calculations, and
                     fast credit card or cash tender.</li>
-                <li><strong>Tableside Waiter Handhelds:</strong> Mobile table ordering, seat-specific meal
+                <li class="sub-card"><strong>Tableside Waiter Handhelds:</strong> Mobile table ordering, seat-specific
+                    meal
                     modifications, and immediate digital dispatch to the kitchen.</li>
-                <li><strong>Kitchen Display Systems (KDS):</strong> Paperless line-cook display screens that organize
+                <li class="sub-card"><strong>Kitchen Display Systems (KDS):</strong> Paperless line-cook display screens
+                    that organize
                     pending orders by prep station and cooking time.</li>
-                <li><strong>Human Resources (HR):</strong> Shift scheduling, digital time clocks, tip pooling
+                <li class="sub-card"><strong>Human Resources (HR):</strong> Shift scheduling, digital time clocks, tip
+                    pooling
                     distributions, and staff attendance logs.</li>
-                <li><strong>Sales &amp; Financial Analytics:</strong> Live revenue tracking, menu category breakdowns,
+                <li class="sub-card"><strong>Sales &amp; Financial Analytics:</strong> Live revenue tracking, menu
+                    category breakdowns,
                     discount auditing, and automated daily closeout reports.</li>
-                <li><strong>Floor &amp; Shift Management:</strong> Real-time table occupancy maps, server station
+                <li class="sub-card"><strong>Floor &amp; Shift Management:</strong> Real-time table occupancy maps,
+                    server station
                     allocations, and supervisor override approvals.</li>
-                <li><strong>Owner Business Intelligence:</strong> High-level profit margin analysis, multi-branch
+                <li class="sub-card"><strong>Owner Business Intelligence:</strong> High-level profit margin analysis,
+                    multi-branch
                     comparisons, and remote mobile oversight.</li>
-                <li><strong>System Administration:</strong> Granular role-based security permissions, hardware terminal
+                <li class="sub-card"><strong>System Administration:</strong> Granular role-based security permissions,
+                    hardware terminal
                     pairing, and menu catalog management.</li>
             </ul>
         </section>
@@ -77,7 +94,7 @@
         <section>
             <h2>Platform Edition &amp; Subscription Pricing</h2>
             <p>Choose the right software tier tailored to the scale of your food and beverage operations:</p>
-            <table border="1">
+            <table>
                 <caption>BistroFlow software licensing tiers and included features</caption>
                 <thead>
                     <tr>
@@ -128,8 +145,9 @@
         <p>
             Site Navigation:
             <a href="index.html">Home</a> |
-            <a href="./pages/about.html">About Us</a> |
-            <a href="./pages/FreeTrial.html">Free Trial &amp; Inquiries</a>
+            <a href="pages/about.html">About Us</a> |
+            <a href="pages/Manager_Dash.html">Manager Dashboard</a> |
+            <a href="pages/FreeTrial.html">Free Trial &amp; Inquiries</a>
         </p>
     </footer>
 

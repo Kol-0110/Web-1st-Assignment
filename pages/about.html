@@ -5,77 +5,82 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BistroFlow - About Us &amp; Platform Capabilities</title>
+    <link rel="stylesheet" href="../style.css">
 </head>
 
 <body>
-
-    <header>
-        <a href="/index.html"><img src="/images/restaurant-logo.png" alt="Zema Restaurant Managment system Logo"
-                width="100" height="100"></a>
-        <h1>About Us - Our Comprehensive Restaurant Solutions</h1>
-        <p>Learn about BistroFlow by Zema Software Solutions, our mission to modernize dining operations, and how each
-            department role interacts within our unified platform.</p>
-        <nav>
-            <p><strong>Main Website Navigation:</strong></p>
-            <ul>
-                <li><a href="/index.html">Home</a></li>
-                <li><a href="about.html">About Us</a></li>
+    <nav>
+        <div class="nav-container">
+            <a href="../index.html" class="brand">Zema (BistroFlow)</a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html" class="active">About Us</a></li>
+                <li><a href="Manager_Dash.html">Manager Dashboard</a></li>
                 <li><a href="FreeTrial.html">Free Trial &amp; Inquiries</a></li>
             </ul>
-            <p><strong>Interactive Operational System Demos (Special Access):</strong></p>
-            <ul>
-                <li><a href="Manager_Dash.html">Manager Dashboard System Demo <strong>"Available"</strong> &raquo;</a>
-                </li>
-                <li><a href="waiter.html">Waiter Ordering System Demo <strong>Soon to be Released</strong> &raquo;</a>
-                </li>
-                <li><a href="kds.html">Kitchen Display System (KDS) Demo <strong>Soon to be Released</strong>
-                        &raquo;</a></li>
-            </ul>
-        </nav>
+        </div>
+        <div class="sub-nav">
+            <div class="sub-nav-inner">
+                <span class="sub-nav-label">Interactive Demos:</span>
+                <ul>
+                    <li><a href="Manager_Dash.html">Manager Dashboard (Available) &raquo;</a></li>
+                    <li><a href="waiter.html">Waiter Ordering (Soon) &raquo;</a></li>
+                    <li><a href="kds.html">Kitchen Display System (Soon) &raquo;</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <a href="../index.html"><img src="../images/restaurant-logo.png" alt="Zema Restaurant Management System Logo"
+                width="100" height="100"></a>
+        <div>
+            <h1>About Us - Our Comprehensive Restaurant Solutions</h1>
+            <p>Learn about BistroFlow by Zema Software Solutions, our mission to modernize dining operations, and how each
+                department role interacts within our unified platform.</p>
+        </div>
     </header>
 
     <main>
         <section>
             <h2>Who We Are &amp; What We Offer</h2>
-            <p>At BistroFlow, we develop specialized hospitality technology designed to unite front-of-house
-                hospitality, back-of-house culinary production, and administrative leadership into one harmonious
-                workflow.</p>
-            <p>Traditional restaurant setups rely on disconnected cash registers, handwritten ticket slips, and paper
-                shift schedules. Our software replaces those bottlenecks with instantaneous digital communication. Every
-                table order, ticket bump, shift punch, and payment transaction updates in real time across the entire
-                venue.</p>
-            <p>
-                <img src="/images/pos-system.png"
-                    alt="Overview of the BistroFlow connected restaurant hardware and touch terminal system" width="600"
-                    height="300">
-            </p>
+            <div class="media-row">
+                <div class="media-text">
+                    <p>At BistroFlow, we develop specialized hospitality technology designed to unite front-of-house
+                        hospitality, back-of-house culinary production, and administrative leadership into one harmonious
+                        workflow.</p>
+                    <p>Traditional restaurant setups rely on disconnected cash registers, handwritten ticket slips, and paper
+                        shift schedules. Our software replaces those bottlenecks with instantaneous digital communication. Every
+                        table order, ticket bump, shift punch, and payment transaction updates in real time across the entire
+                        venue.</p>
+                </div>
+                <img src="../images/pos-system.png"
+                    alt="Overview of the BistroFlow connected restaurant hardware and touch terminal system" width="420"
+                    height="210">
+            </div>
         </section>
 
         <section>
             <h2>Interactive Frontline Systems (Explore Live Demos)</h2>
             <p>Three of our frontline operational modules feature complete interactive simulation pages so you can
                 experience how food orders move from tableside to the kitchen line and final checkout:</p>
-            <ul>
-                <li>
-                    <strong> Manager Dashboard:</strong> To make it indispensable, focus on operational exceptions,
-                    real-time bottlenecks, and variance tracking rather than just displaying total daily sales. Here are
-                    the high-value features that make a manager dashboard genuinely worth having:
-                    <br>
-                    <a href="Manager_Dash.html">Launch the Interactive Manager Dashboard System Page &raquo;</a>
+            <ul class="card-grid">
+                <li class="sub-card">
+                    <strong>Manager Dashboard:</strong> To make it indispensable, focus on operational exceptions,
+                    real-time bottlenecks, and variance tracking rather than just displaying total daily sales.
+                    <p><a href="Manager_Dash.html" class="btn">Launch Manager Dashboard &raquo;</a></p>
                 </li>
-                <li>
+                <li class="sub-card">
                     <strong>Waiter Ordering System:</strong> The handheld tableside companion for floor servers to open
                     dining checks, record party size, select appetizers and entrees with custom dietary modifications,
                     and dispatch tickets directly to cooking stations.
-                    <br>
-                    <a href="waiter.html">Launch the Interactive Waiter Ordering System Page &raquo;</a>
+                    <p><a href="waiter.html" class="btn">Launch Waiter System &raquo;</a></p>
                 </li>
-                <li>
+                <li class="sub-card">
                     <strong>Kitchen Display System (KDS):</strong> The paperless digital screen for line chefs and
                     kitchen expeditors that sorts orders by prep station, tracks cooking timers, flags urgent orders,
                     and allows cooks to bump fulfilled tickets.
-                    <br>
-                    <a href="kds.html">Launch the Interactive Kitchen Display System (KDS) Page &raquo;</a>
+                    <p><a href="kds.html" class="btn">Launch KDS Page &raquo;</a></p>
                 </li>
             </ul>
         </section>
@@ -131,7 +136,7 @@
             <h2>Hospitality Department Role &amp; Module Comparison</h2>
             <p>The table below summarizes each role across our restaurant management ecosystem, their core
                 responsibilities, and where to access their full interface:</p>
-            <table border="1">
+            <table>
                 <caption>Overview of BistroFlow restaurant ecosystem roles and access points</caption>
                 <thead>
                     <tr>
@@ -222,8 +227,9 @@
         <p>Direct inquiries: <a href="mailto:info@bistroflow.com">info@bistroflow.com</a></p>
         <p>
             Website Navigation:
-            <a href="index.html">Home</a> |
+            <a href="../index.html">Home</a> |
             <a href="about.html">About Us</a> |
+            <a href="Manager_Dash.html">Manager Dashboard</a> |
             <a href="FreeTrial.html">Free Trial &amp; Inquiries</a>
         </p>
     </footer>

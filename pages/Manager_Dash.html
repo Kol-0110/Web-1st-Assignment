@@ -5,26 +5,41 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manager Dashboard</title>
+    <link rel="stylesheet" href="../style.css">
 </head>
 
 <body>
-    <header>
-        <a href="/index.html"><img src="/images/restaurant-logo.png" alt="Zema Restaurant Managment system Logo"
+    <nav>
+        <div class="nav-container">
+            <a href="../index.html" class="brand">Zema (BistroFlow)</a>
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="Manager_Dash.html" class="active">Manager Dashboard</a></li>
+                <li><a href="FreeTrial.html">Start 3-Day Free Trial</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <a href="../index.html"><img src="../images/restaurant-logo.png" alt="Zema Restaurant Management System Logo"
                 width="100" height="100"></a>
-        <h1>Zema Software solutions- Restaurant Management System</h1>
+        <div>
+            <h1>Zema Software Solutions - Restaurant Management System</h1>
+            <p>Live manager dashboard for daily revenue tracking, top-selling menu items, and floor occupancy.</p>
+        </div>
     </header>
     <main>
         <section>
-            <h2>Daily Key performace Indicators</h2>
+            <h2>Daily Key Performance Indicators</h2>
             <p>Summary for business date: Monday, November 9, 2026. Metrics update dynamically from all active
                 registers.</p>
-            <ul>
-                <li><strong>Total Gross Revenue Today:</strong> $4,850.50</li>
-                <li><strong>Completed Dining Orders:</strong> 142 tickets</li>
-                <li><strong>Average Table Check:</strong> $34.16 per party</li>
-                <li><strong>Active Dining Tables:</strong> 18 occupied out of 24 tables (75% floor capacity)</li>
-                <li><strong>Staff Currently Clocked In:</strong> 6 servers, 3 line cooks, 2 cashiers, 1 floor manager
-                </li>
+            <ul class="card-grid">
+                <li class="sub-card"><strong>Total Gross Revenue Today:</strong> $4,850.50</li>
+                <li class="sub-card"><strong>Completed Dining Orders:</strong> 142 tickets</li>
+                <li class="sub-card"><strong>Average Table Check:</strong> $34.16 per party</li>
+                <li class="sub-card"><strong>Active Dining Tables:</strong> 18 occupied out of 24 tables (75% floor capacity)</li>
+                <li class="sub-card"><strong>Staff Currently Clocked In:</strong> 6 servers, 3 line cooks, 2 cashiers, 1 floor manager</li>
             </ul>
         </section>
 
@@ -107,10 +122,10 @@
         <section>
             <h2>Live Floor &amp; Table Occupancy Status</h2>
             <p>Current floor seating arrangement across restaurant dining zones:</p>
-            <ul>
-                <li><strong>Zone A (Outdoor Patio):</strong> 5 tables occupied, 1 table available</li>
-                <li><strong>Zone B (Main Dining Room):</strong> 10 tables occupied, 2 tables available</li>
-                <li><strong>Zone C (Private Booths):</strong> 3 tables occupied, 3 tables available</li>
+            <ul class="card-grid">
+                <li class="sub-card"><strong>Zone A (Outdoor Patio):</strong> 5 tables occupied, 1 table available</li>
+                <li class="sub-card"><strong>Zone B (Main Dining Room):</strong> 10 tables occupied, 2 tables available</li>
+                <li class="sub-card"><strong>Zone C (Private Booths):</strong> 3 tables occupied, 3 tables available</li>
             </ul>
         </section>
 
@@ -128,9 +143,10 @@
         <p>Technical support : <a href="mailto:support@bistroflow.com">support@bistroflow.com</a></p>
         <p>
             Quick Links:
-            <a href="index.html">Home Page</a> |
-            <a href="Contact.html">Contact info</a> |
-            <a href="trial.html">Start 3-Day Free Trial</a>
+            <a href="../index.html">Home Page</a> |
+            <a href="about.html">About Us</a> |
+            <a href="Manager_Dash.html">Manager Dashboard</a> |
+            <a href="FreeTrial.html">Start 3-Day Free Trial</a>
         </p>
     </footer>
 </body>
